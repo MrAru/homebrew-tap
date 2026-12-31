@@ -1,7 +1,7 @@
 # Casks/revda.rb
 cask "revda" do
-  version "2026.09.09-5e64b15"
-  sha256 "98e9f28e746dabb6c2a402897ed5757671a0c9f5cf134d54cfcba070b5b260d9"
+  version "2026.12.31-cace033"
+  sha256 "1ea4cc8407fc97cc779feaf11eebd20267f28f8c3740bee39cbe7cb9bc5bcb4e"
 
   url "https://github.com/MrAru/revda-macos-build/releases/download/#{version}/Revda-macOS-aarch64.dmg"
   name "Revda"
